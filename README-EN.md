@@ -1,13 +1,13 @@
-# MyAgent
+# Cyber Ranger
 
-A FastAPI service skeleton for the MyAgent project, with one example endpoint.
+A **CLI-first** personal interest agent with embedded MCP tools (weather / web search / mail), migrated from `my-mcp` on the rog host.
+
+Chinese README (source of truth): [README.md](README.md). MCP client notes: [docs/mcp-client.md](docs/mcp-client.md).
 
 ```bash
 uv sync
-uv run myagent
-curl http://127.0.0.1:8000/api/v1/hello
+uv run cyber-ranger                # interactive console (Claude Code–style)
+uv run cyber-ranger start|stop|restart|status [module]
+uv run cyber-ranger skills list
+uv run cyber-ranger brief --dry-run
 ```
-
-The server listens on `0.0.0.0:8000`, so other devices on the same LAN can reach it at `http://<host-lan-ip>:8000`.
-
-See [README.md](README.md) for the Chinese guide.

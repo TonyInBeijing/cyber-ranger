@@ -1,16 +1,21 @@
 [project]
-name = "myagent"
+name = "cyber-ranger"
 version = "0.1.0"
-description = "MyAgent HTTP service"
+description = "Cyber Ranger — personal interest agent CLI + MCP tools"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "fastapi>=0.115.0",
+    "typer>=0.15.0",
+    "rich>=13.0.0",
+    "httpx[socks]>=0.28",
+    "mcp>=2.3,<3",
+    "pydantic>=2",
+    "pydantic-settings>=2",
     "uvicorn[standard]>=0.32.0",
 ]
 
 [project.scripts]
-myagent = "myagent.main:run"
+cyber-ranger = "cyber_ranger.cli:app"
 
 [build-system]
 requires = ["setuptools>=68", "wheel"]

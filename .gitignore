@@ -27,6 +27,7 @@ env/
 !.env.example
 *.local.yaml
 config/local.yaml
+mcp.json
 
 # IDE / OS
 .idea/
@@ -34,7 +35,11 @@ config/local.yaml
 *.swp
 .DS_Store
 
-# Runtime data
+# Runtime data / briefing artifacts
 data/
 *.log
-.myagent/
+.cyber-ranger/
+out/raw/*
+!out/raw/.gitkeep
+out/briefings/*
+!out/briefings/.gitkeep
